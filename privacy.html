@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020617">
+  <title>Privacy Policy — ChatVault</title>
+  <meta name="description" content="Official Privacy Policy for ChatVault — Local AI Chat Exporter (Manifest V3 Chrome Extension). 100% local-first processing, zero cloud conversation uploads, and Chrome Web Store Limited Use compliance.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="ChatVault Home">
+        <img class="brand-icon" src="assets/icon-128.png" alt="ChatVault logo" width="34" height="34">
+        <span>ChatVault</span>
+        <span class="brand-tag">Local-First</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="active" href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-pro btn-sm" href="index.html#pricing">Get Pro — $19</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="container">
+        <a class="back-link" href="index.html">&larr; Back to Home</a>
+        <div>
+          <span class="pill-badge">
+            <span class="pill-dot" aria-hidden="true"></span>
+            Chrome Web Store &amp; Creem Compliance
+          </span>
+        </div>
+        <h1>Privacy Policy — ChatVault</h1>
+        <div class="doc-meta">
+          <span><strong>Product:</strong> ChatVault — Local AI Chat Exporter (<code>v1.0.0</code>, Manifest V3 Chrome Extension)</span>
+          <span><strong>Effective Date:</strong> 2026-12-11</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-layout">
+      <aside class="doc-toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <ul>
+          <li><a href="#core-privacy">1. Core Privacy Guarantee</a></li>
+          <li><a href="#not-collected">2. Data We Do NOT Collect</a></li>
+          <li><a href="#local-storage">3. Local Storage Usage</a></li>
+          <li><a href="#pro-licensing">4. Optional Pro License (Creem)</a></li>
+          <li><a href="#permissions">5. Browser Permissions</a></li>
+          <li><a href="#limited-use">6. Chrome Web Store Limited Use</a></li>
+          <li><a href="#user-controls">7. User Controls &amp; Deletion</a></li>
+          <li><a href="#contact">8. Contact &amp; Updates</a></li>
+        </ul>
+      </aside>
+
+      <div class="doc-content">
+        <section id="core-privacy" class="doc-card highlight-emerald">
+          <h2>1. Core Privacy Guarantee (Zero Cloud Uploads)</h2>
+          <p>
+            ChatVault is engineered on a strict <strong>100% Local-First</strong> architecture.
+            Every stage of conversation extraction and document generation runs entirely inside
+            your local Chrome browser:
+          </p>
+          <ul>
+            <li>
+              <strong>Local DOM Parsing:</strong> Supported AI conversation pages are parsed in
+              memory within your active browser tab into a structured Intermediate Representation (IR).
+            </li>
+            <li>
+              <strong>Local Document Generation:</strong>
+              <ul>
+                <li>
+                  <strong>Markdown (<code>.md</code>)</strong> serialization (YAML frontmatter,
+                  dynamic code fences, GFM tables, and LaTeX math restoration) and clipboard copying
+                  happen 100% locally.
+                </li>
+                <li>
+                  <strong>Word (<code>.docx</code>)</strong> OOXML packaging runs 100% client-side
+                  in your browser using a bundled library (<code>docx</code>).
+                </li>
+                <li>
+                  <strong>Vector PDF Studio</strong> renders locally in an extension-hosted print
+                  view (<code>print.html</code>) using bundled offline KaTeX CSS and font assets—no
+                  external CDN requests are ever made.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Zero Conversation Uploads:</strong> ChatVault <strong>never</strong> transmits
+              your chat messages, prompts, AI responses, conversation titles, URLs, or browsing
+              history to any developer server or third-party cloud service.
+            </li>
+          </ul>
+        </section>
+
+        <section id="not-collected" class="doc-card">
+          <h2>2. Data We Do NOT Collect</h2>
+          <p>
+            ChatVault does <strong>not</strong> collect, store remotely, sell, or share any of the
+            following:
+          </p>
+          <ul>
+            <li>
+              Chat transcripts, prompts, AI responses, thinking/reasoning blocks, code snippets, or
+              conversation titles.
+            </li>
+            <li>
+              Browsing history, tab URLs outside the active supported AI chat tab you choose to
+              export, or background page monitoring.
+            </li>
+            <li>
+              Personally Identifiable Information (PII) such as your name, email address, account
+              credentials, or AI platform session tokens/cookies.
+            </li>
+            <li>
+              Analytics, behavioral telemetry, crash reporting beacons, advertising identifiers, or
+              third-party tracking scripts (zero Google Analytics, zero trackers, zero ads).
+            </li>
+          </ul>
+        </section>
+
+        <section id="local-storage" class="doc-card">
+          <h2>3. Local Storage Usage (<code>chrome.storage.local</code>)</h2>
+          <p>
+            ChatVault uses Chrome's local-only extension storage (<code>chrome.storage.local</code>)
+            strictly on your device to preserve user experience and Pro license state across browser
+            restarts. Nothing stored in <code>chrome.storage.local</code> is synced to external
+            developer servers.
+          </p>
+          <div class="table-wrap">
+            <table class="doc-table">
+              <thead>
+                <tr>
+                  <th>Storage Key</th>
+                  <th>Purpose</th>
+                  <th>Leaves Your Device?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>chatvault_export_preferences_v1</code></td>
+                  <td>
+                    Stores your preferred export format (<code>markdown</code>, <code>docx</code>,
+                    or <code>pdf</code>) and toggle settings (metadata frontmatter, Quick Outline,
+                    AI thinking blocks, preview state).
+                  </td>
+                  <td><strong>No</strong> (100% local)</td>
+                </tr>
+                <tr>
+                  <td><code>chatvault_print_payload_v1</code></td>
+                  <td>
+                    Temporarily passes the locally parsed conversation IR and PDF options from the
+                    extension popup to the local PDF Studio tab (<code>print.html</code>).
+                  </td>
+                  <td><strong>No</strong> (100% local)</td>
+                </tr>
+                <tr>
+                  <td><code>chatvault_instance_name_v1</code></td>
+                  <td>
+                    Stores a randomly generated anonymous device/browser label
+                    (<code>ChatVault-Chrome-&lt;hex&gt;</code>) generated via Web Crypto for Creem
+                    device-slot activation.
+                  </td>
+                  <td>Only sent during optional Pro license activation</td>
+                </tr>
+                <tr>
+                  <td><code>chatvault_license_record_v1</code></td>
+                  <td>
+                    Caches your Pro license status (<code>active</code>, <code>expired</code>,
+                    <code>invalid</code>), masked/normalized license key, Creem
+                    <code>instanceId</code>, and validation timestamps to support a
+                    <strong>24-hour local validation cache</strong> and a
+                    <strong>7-day offline grace period</strong>.
+                  </td>
+                  <td>Only License Key &amp; <code>instanceId</code> are sent during optional Pro validation/deactivation</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="pro-licensing" class="doc-card">
+          <h2>4. Optional Pro License Activation (Creem)</h2>
+          <p>
+            Using ChatVault's <strong>Free</strong> tier (Markdown <code>.md</code> export and
+            1-click copy) requires <strong>zero network requests</strong> of any kind.
+          </p>
+          <p>
+            If you choose to purchase <strong>ChatVault Pro ($19 one-time buyout, no subscription)</strong>
+            via Creem and activate a License Key inside the extension:
+          </p>
+          <ul>
+            <li>
+              <strong>When Network Requests Occur:</strong> Network communication occurs
+              <strong>only</strong> when you explicitly click <strong>Activate</strong>, trigger
+              manual/periodic <strong>Revalidation</strong> (at most once every 24 hours when
+              online), or click <strong>Deactivate</strong> on an activated Pro license.
+            </li>
+            <li>
+              <strong>Stateless Verification Gateway:</strong> Requests are routed through a
+              stateless proxy gateway (<code>server/creem-license-proxy.ts</code>) directly to the
+              official <strong>Creem License API</strong> (<code>/v1/licenses/activate</code>,
+              <code>/v1/licenses/validate</code>, <code>/v1/licenses/deactivate</code>).
+            </li>
+            <li>
+              <strong>Minimal Transmitted Payload:</strong> Only your <strong>License Key</strong>
+              and the randomly generated anonymous browser identifier
+              (<code>ChatVault-Chrome-&lt;hex&gt;</code>) or Creem <code>instance_id</code> are
+              transmitted. <strong>No</strong> conversation text, page URLs, personal profile data,
+              or browsing history are ever included.
+            </li>
+            <li>
+              <strong>Payment Processing:</strong> Checkout and billing for ChatVault Pro are
+              handled externally on Creem's hosted checkout page under Creem's own Privacy Policy.
+              ChatVault never sees or stores your credit card or billing details.
+            </li>
+          </ul>
+        </section>
+
+        <section id="permissions" class="doc-card">
+          <h2>5. Browser Permissions Explained</h2>
+          <p>ChatVault requests the minimum Manifest V3 permissions required to function:</p>
+          <ul>
+            <li>
+              <strong><code>activeTab</code>:</strong> Grants temporary access to read the DOM of the
+              currently active supported AI chat tab <strong>only</strong> when you explicitly click
+              the ChatVault extension icon or initiate an export.
+            </li>
+            <li>
+              <strong><code>storage</code>:</strong> Saves your local export preferences, temporary
+              local PDF Studio print payload, anonymous device instance label, and Pro license cache
+              in <code>chrome.storage.local</code>.
+            </li>
+            <li>
+              <strong><code>downloads</code>:</strong> Saves locally generated <code>.md</code> and
+              <code>.docx</code> files directly to your browser's local Downloads folder.
+            </li>
+            <li>
+              <strong><code>host_permissions</code></strong> (<code>https://chatgpt.com/*</code>,
+              <code>https://chat.openai.com/*</code>, <code>https://claude.ai/*</code>,
+              <code>https://gemini.google.com/*</code>): Strictly scoped to the four official AI
+              chat domains supported by ChatVault. Used solely to inject an isolated Shadow DOM
+              quick-export floating button and parse conversation DOM nodes locally on-page.
+            </li>
+          </ul>
+        </section>
+
+        <section id="limited-use" class="doc-card">
+          <h2>6. Chrome Web Store Limited Use Compliance Statement</h2>
+          <p>
+            ChatVault's use and transfer to any other app of information received from Chrome/Google
+            APIs strictly adheres to the <strong>Chrome Web Store User Data Policy</strong>,
+            including the <strong>Limited Use</strong> requirements:
+          </p>
+          <ol>
+            <li>
+              Data accessed via <code>activeTab</code> and scoped <code>host_permissions</code> is
+              used solely to provide the user-facing conversation export feature inside your local
+              browser.
+            </li>
+            <li>
+              ChatVault does <strong>not</strong> transfer, sell, or disclose user conversation data
+              to third parties, data brokers, or advertising platforms.
+            </li>
+            <li>
+              ChatVault does <strong>not</strong> use any accessed page content for personalized
+              advertising, creditworthiness evaluation, lending, or AI model training.
+            </li>
+            <li>
+              No human reads your conversation data; all parsing and document generation occur
+              locally on your machine.
+            </li>
+          </ol>
+        </section>
+
+        <section id="user-controls" class="doc-card">
+          <h2>7. User Controls &amp; Data Deletion</h2>
+          <p>You remain in complete control of all local data stored by ChatVault:</p>
+          <ul>
+            <li>
+              <strong>Deactivate License:</strong> Open the ChatVault extension popup and deactivate
+              your Pro license key to remove <code>chatvault_license_record_v1</code> from local
+              storage and release your activation slot on Creem.
+            </li>
+            <li>
+              <strong>Clear Extension Storage:</strong> You can clear all locally stored
+              preferences, cached print payloads, and license records at any time via Chrome's
+              site/extension storage settings.
+            </li>
+            <li>
+              <strong>Uninstall:</strong> Uninstalling ChatVault from
+              <code>chrome://extensions</code> immediately and permanently deletes all data stored in
+              <code>chrome.storage.local</code>.
+            </li>
+          </ul>
+        </section>
+
+        <section id="contact" class="doc-card">
+          <h2>8. Contact &amp; Updates</h2>
+          <p>
+            If you have any privacy questions, security disclosures, or data-handling inquiries,
+            please contact us at:
+          </p>
+          <ul>
+            <li>
+              <strong>Support Email:</strong>
+              <a href="mailto:support@chatvault.app">support@chatvault.app</a>
+            </li>
+          </ul>
+          <p>
+            We may update this Privacy Policy to reflect product or regulatory changes. Any updates
+            will revise the <strong>Effective Date</strong> at the top of this document.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-icon" src="assets/icon-128.png" alt="ChatVault logo" width="32" height="32">
+            <span>ChatVault</span>
+          </a>
+          <p>
+            100% local-first Chrome Manifest V3 extension for exporting ChatGPT, Claude, and Gemini
+            conversations without cloud uploads.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#pricing">Pricing ($0 / $19)</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Support</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="refund.html">14-Day Refund Policy</a></li>
+            <li><a href="mailto:support@chatvault.app">support@chatvault.app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 ChatVault. Independent software—not affiliated with OpenAI, Anthropic, or Google.</span>
+        <span>Effective Date: 2026-12-11</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
